@@ -7,6 +7,58 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   /* ------------------------------------------------------------------------
+     0. DARK & LIGHT THEME TOGGLE
+     ------------------------------------------------------------------------ */
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  const prefersDarkScheme = window.matchMedia('(prefers-color-scheme: dark)');
+
+  function getSavedTheme() {
+    const savedTheme = localStorage.getItem('portfolio-theme');
+    if (savedTheme) {
+      return savedTheme;
+    }
+    return 'dark'; // Default portfolio style is Dark Mode
+  }
+
+  function applyTheme(theme) {
+    if (theme === 'light') {
+      document.documentElement.setAttribute('data-theme', 'light');
+      if (themeToggleBtn) {
+        themeToggleBtn.innerHTML = '<i class="fa-solid fa-sun" style="color: #f59e0b;"></i>';
+        themeToggleBtn.setAttribute('title', 'Switch to Dark Mode');
+        themeToggleBtn.setAttribute('aria-label', 'Switch to Dark Mode');
+      }
+    } else {
+      document.documentElement.removeAttribute('data-theme');
+      if (themeToggleBtn) {
+        themeToggleBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
+        themeToggleBtn.setAttribute('title', 'Switch to Light Mode');
+        themeToggleBtn.setAttribute('aria-label', 'Switch to Light Mode');
+      }
+    }
+  }
+
+  // Initialize theme on load
+  let currentTheme = getSavedTheme();
+  applyTheme(currentTheme);
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      currentTheme = (currentTheme === 'light') ? 'dark' : 'light';
+      applyTheme(currentTheme);
+      localStorage.setItem('portfolio-theme', currentTheme);
+    });
+  }
+
+  // Listen for system theme preference changes if user hasn't set explicit preference
+  prefersDarkScheme.addEventListener('change', (e) => {
+    if (!localStorage.getItem('portfolio-theme')) {
+      currentTheme = e.matches ? 'dark' : 'light';
+      applyTheme(currentTheme);
+    }
+  });
+
+  /* ------------------------------------------------------------------------
      1. TYPING ANIMATION FOR HERO TITLE
      ------------------------------------------------------------------------ */
   const typingElement = document.getElementById('typing-text');
