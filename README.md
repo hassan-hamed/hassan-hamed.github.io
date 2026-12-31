@@ -12,7 +12,7 @@
 - **تضمين جميع مشاريع GitHub الحقيقية:** عرض مميز لمشروع **Spider-Clock v2.0**، ومستودع **Data-Science**، و **Qr-Generator**، وقاعدة بيانات الفنادق، ومولّد كلمات المرور، ومختبر **h_for_fun** مع نافذة دراسة حالة (Case Study) وروابط مباشرة لكل مستودع.
 - **منظومة مهارات مهنية + عارض كود تفاعلي:** تصنيف المهارات حسب المجال ومستوى الإتقان الفعلي دون نسب مئوية وهمية، مع نافذة كود تفاعلية (`profile.py`, `stack.json`, `focus.md`).
 - **سيرة ذاتية تنفيذية متوافقة مع ATS:** معاينة وطباعة/حفظ PDF بتنسيق A4 نظيف.
-- **تواصل حقيقي وفعّال:** نسخ سريع للبريد والهاتف بضغطة زر، ومُنشئ رسائل يفتح مسودة Gmail أو تطبيق البريد مباشرةً.
+- **تواصل حقيقي وفعّال:** نسخ سريع للبريد الإلكتروني بضغطة زر، ومُنشئ رسائل يفتح مسودة Gmail أو تطبيق البريد مباشرةً.
 
 ---
 
@@ -26,7 +26,7 @@ Executive personal portfolio website of **Hassan Hamed** — Physics & Computer 
 - **Complete GitHub Portfolio Showcase:** Features flagship **Spider-Clock v2.0**, **Data-Science Practice Hub**, **Qr-Generator**, **Hotel Management Database**, **Strong Password Generator**, and **Creative Canvas Lab (`h_for_fun`)** with direct repo links and architecture case-study modals.
 - **Domain-Based Skills & Interactive Profile Inspector:** Replaces cliché percentage bars with structured competency tiers and an interactive `profile.py` / `stack.json` / `focus.md` inspector.
 - **ATS-Ready Printable CV:** Clean A4 resume preview and direct browser Print/Save-as-PDF export.
-- **Real Direct Contact Workflow:** One-click clipboard copy for email/phone plus a validated composer opening a pre-filled Gmail draft or `mailto:` client.
+- **Real Direct Contact Workflow:** One-click clipboard copy for email plus a validated composer opening a pre-filled Gmail draft or `mailto:` client.
 
 ---
 

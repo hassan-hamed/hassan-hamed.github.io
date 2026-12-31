@@ -167,7 +167,6 @@
       'contact.subtitle':
         'Open to Data Analyst, Junior Data Scientist, and Python Developer roles—full-time, remote, or collaborative projects.',
       'contact.email': 'Email',
-      'contact.phone': 'Phone / WhatsApp',
       'contact.formTitle': 'Direct Email Composer',
       'contact.formNote': 'Compose your message below—clicking send opens a pre-filled Gmail draft directly to Hassan (or copies it to your clipboard).',
       'contact.t1': 'Job Opportunity',
@@ -337,7 +336,6 @@
       'contact.subtitle':
         'متاح لفرص محلل بيانات، عالم بيانات مبتدئ، ومطور بايثون — دوام كامل أو عن بُعد أو مشاريع تعاونية.',
       'contact.email': 'البريد الإلكتروني',
-      'contact.phone': 'الهاتف / واتساب',
       'contact.formTitle': 'مُنشئ الرسائل المباشر',
       'contact.formNote': 'اكتب رسالتك أدناه — سيفتح زر الإرسال مسودة Gmail جاهزة وموجّهة مباشرةً إلى حسن (مع إمكانية الإرسال عبر تطبيق البريد الافتراضي).',
       'contact.t1': 'فرصة عمل',
